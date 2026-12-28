@@ -15,6 +15,6 @@ public class TypeCastingSolve {
         System.out.println("=== [문제3] 문자와 정수의 형변환 ===");
         char ch = 'A';
         int code = ch;
-        System.out.println("A의 code value : "+code);
+        System.out.println();
     }
 }

@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/01-java-dongho.iml" filepath="$PROJECT_DIR$/01-java-dongho.iml" />
+      <module fileurl="file://$PROJECT_DIR$/codingPrectice/codingPrectice.iml" filepath="$PROJECT_DIR$/codingPrectice/codingPrectice.iml" />
     </modules>
   </component>
 </project>
